@@ -1,0 +1,7 @@
+# Display & Fingerprint
+ro.surface_flinger.has_HDR_display=false
+ro.surface_flinger.has_wide_color_display=false
+ro.surface_flinger.supports_background_blur=0
+ro.surface_flinger.use_color_management=false
+persist.vendor.fingerprint.type=side
+persist.vendor.fingerprint.sensor_location=720|667|75|local:4630946192878969217,720|667|75|local:4630946267566966401
